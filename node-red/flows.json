@@ -1,0 +1,1007 @@
+[
+    {
+        "id": "28ed004ea3c30f44",
+        "type": "tab",
+        "label": "fermenter",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "f7d6f9d389bc0a66",
+        "type": "mqtt-broker",
+        "name": "Aedes MQTT broker",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "bb85b1b2bb779b0b",
+        "type": "ui_tab",
+        "name": "Home",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "3fa8f2d0f7444e45",
+        "type": "ui_group",
+        "name": "charts",
+        "tab": "bb85b1b2bb779b0b",
+        "order": 1,
+        "disp": false,
+        "width": 30,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "46d68467558adebc",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-dark",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "reset": false
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#097479",
+                    "value": "#097479",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#097479",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#0eb8c0",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#555555",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#eeeeee",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#097479",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "ccf2d45e4c2437a0",
+        "type": "server",
+        "name": "Home Assistant",
+        "version": 6,
+        "addon": false,
+        "rejectUnauthorizedCerts": true,
+        "ha_boolean": [
+            "y",
+            "yes",
+            "true",
+            "on",
+            "home",
+            "open"
+        ],
+        "connectionDelay": true,
+        "cacheJson": true,
+        "heartbeat": false,
+        "heartbeatInterval": 30,
+        "areaSelector": "friendlyName",
+        "deviceSelector": "friendlyName",
+        "entitySelector": "friendlyName",
+        "statusSeparator": ": ",
+        "statusYear": "hidden",
+        "statusMonth": "short",
+        "statusDay": "numeric",
+        "statusHourCycle": "default",
+        "statusTimeFormat": "h:m",
+        "enableGlobalContextStore": false
+    },
+    {
+        "id": "965ec0040dc28ba9",
+        "type": "ha-device-config",
+        "name": "Node-RED",
+        "hwVersion": "",
+        "manufacturer": "Node-RED",
+        "model": "",
+        "swVersion": ""
+    },
+    {
+        "id": "1b1edeb98e9cc695",
+        "type": "ha-entity-config",
+        "server": "ccf2d45e4c2437a0",
+        "deviceConfig": "965ec0040dc28ba9",
+        "name": "esp32_temperature",
+        "version": 6,
+        "entityType": "sensor",
+        "haConfig": [
+            {
+                "property": "name",
+                "value": "Temperatura de fermentação"
+            },
+            {
+                "property": "icon",
+                "value": ""
+            },
+            {
+                "property": "entity_picture",
+                "value": ""
+            },
+            {
+                "property": "entity_category",
+                "value": ""
+            },
+            {
+                "property": "device_class",
+                "value": "temperature"
+            },
+            {
+                "property": "unit_of_measurement",
+                "value": "°C"
+            },
+            {
+                "property": "state_class",
+                "value": "measurement"
+            }
+        ],
+        "resend": false,
+        "debugEnabled": false
+    },
+    {
+        "id": "103cebd332382617",
+        "type": "ha-entity-config",
+        "server": "ccf2d45e4c2437a0",
+        "deviceConfig": "965ec0040dc28ba9",
+        "name": "esp32_bubbles",
+        "version": 6,
+        "entityType": "sensor",
+        "haConfig": [
+            {
+                "property": "name",
+                "value": "Taxa de bolhas"
+            },
+            {
+                "property": "icon",
+                "value": ""
+            },
+            {
+                "property": "entity_picture",
+                "value": ""
+            },
+            {
+                "property": "entity_category",
+                "value": ""
+            },
+            {
+                "property": "device_class",
+                "value": ""
+            },
+            {
+                "property": "unit_of_measurement",
+                "value": "b/h"
+            },
+            {
+                "property": "state_class",
+                "value": "measurement"
+            }
+        ],
+        "resend": false,
+        "debugEnabled": false
+    },
+    {
+        "id": "2148f5234809fcc8",
+        "type": "ha-entity-config",
+        "server": "ccf2d45e4c2437a0",
+        "deviceConfig": "965ec0040dc28ba9",
+        "name": "esp32_weight",
+        "version": 6,
+        "entityType": "sensor",
+        "haConfig": [
+            {
+                "property": "name",
+                "value": "Massa do sistema"
+            },
+            {
+                "property": "icon",
+                "value": ""
+            },
+            {
+                "property": "entity_picture",
+                "value": ""
+            },
+            {
+                "property": "entity_category",
+                "value": ""
+            },
+            {
+                "property": "device_class",
+                "value": "weight"
+            },
+            {
+                "property": "unit_of_measurement",
+                "value": "g"
+            },
+            {
+                "property": "state_class",
+                "value": "measurement"
+            }
+        ],
+        "resend": false,
+        "debugEnabled": false
+    },
+    {
+        "id": "61d0451630520ec2",
+        "type": "ha-entity-config",
+        "server": "ccf2d45e4c2437a0",
+        "deviceConfig": "965ec0040dc28ba9",
+        "name": "esp32_weight_change",
+        "version": 6,
+        "entityType": "sensor",
+        "haConfig": [
+            {
+                "property": "name",
+                "value": "Taxa de perda de massa"
+            },
+            {
+                "property": "icon",
+                "value": ""
+            },
+            {
+                "property": "entity_picture",
+                "value": ""
+            },
+            {
+                "property": "entity_category",
+                "value": ""
+            },
+            {
+                "property": "device_class",
+                "value": "weight"
+            },
+            {
+                "property": "unit_of_measurement",
+                "value": "g"
+            },
+            {
+                "property": "state_class",
+                "value": "measurement"
+            }
+        ],
+        "resend": false,
+        "debugEnabled": false
+    },
+    {
+        "id": "28d515261f369ecc",
+        "type": "mqtt in",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "topic": "esp32/temperature",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "f7d6f9d389bc0a66",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 190,
+        "y": 460,
+        "wires": [
+            [
+                "e5fa483187f0da7f"
+            ]
+        ]
+    },
+    {
+        "id": "19f85b7da0499ba2",
+        "type": "aedes broker",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "mqtt_port": 1883,
+        "mqtt_ws_bind": "port",
+        "mqtt_ws_port": "",
+        "mqtt_ws_path": "",
+        "cert": "",
+        "key": "",
+        "certname": "",
+        "keyname": "",
+        "persistence_bind": "memory",
+        "dburl": "",
+        "usetls": false,
+        "x": 190,
+        "y": 380,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "5d2e6516675eea06",
+        "type": "msg-speed",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "frequency": "hour",
+        "interval": 1,
+        "estimation": true,
+        "ignore": false,
+        "pauseAtStartup": false,
+        "topicDependent": false,
+        "x": 610,
+        "y": 580,
+        "wires": [
+            [
+                "d85d070f33c4afa0"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "b8488374fec5d336",
+        "type": "mqtt in",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "topic": "esp32/bubble",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "f7d6f9d389bc0a66",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 170,
+        "y": 580,
+        "wires": [
+            [
+                "60db48bf446960af"
+            ]
+        ]
+    },
+    {
+        "id": "1cd6287d36673e7c",
+        "type": "ui_chart",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "group": "3fa8f2d0f7444e45",
+        "order": 1,
+        "width": 30,
+        "height": 8,
+        "label": "bubbles",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "8",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "604800",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1200,
+        "y": 580,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d6f9d80b135132e6",
+        "type": "ui_chart",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "group": "3fa8f2d0f7444e45",
+        "order": 2,
+        "width": 30,
+        "height": 8,
+        "label": "temperature",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "8",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "604800",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1210,
+        "y": 460,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "930ab88fb11c802b",
+        "type": "mqtt in",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "topic": "esp32/weight",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "f7d6f9d389bc0a66",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 170,
+        "y": 700,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ca3205766332013b",
+        "type": "ui_chart",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "group": "3fa8f2d0f7444e45",
+        "order": 2,
+        "width": 30,
+        "height": 8,
+        "label": "weight",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "8",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "604800",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1190,
+        "y": 700,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "60db48bf446960af",
+        "type": "delay",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "pauseType": "rate",
+        "timeout": "1",
+        "timeoutUnits": "hours",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": true,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 390,
+        "y": 580,
+        "wires": [
+            [
+                "5d2e6516675eea06"
+            ]
+        ]
+    },
+    {
+        "id": "0b00cfb7231f55e8",
+        "type": "smooth",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "property": "payload",
+        "action": "mean",
+        "count": "60",
+        "round": "0",
+        "mult": "single",
+        "reduce": false,
+        "x": 600,
+        "y": 700,
+        "wires": [
+            [
+                "785abdd72867364b",
+                "21221833c2bdfe11",
+                "2b325c7af77b6d41"
+            ]
+        ]
+    },
+    {
+        "id": "e5fa483187f0da7f",
+        "type": "smooth",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "property": "payload",
+        "action": "mean",
+        "count": "10",
+        "round": "2",
+        "mult": "single",
+        "reduce": false,
+        "x": 600,
+        "y": 460,
+        "wires": [
+            [
+                "91a66d9a60cdc7ec"
+            ]
+        ]
+    },
+    {
+        "id": "785abdd72867364b",
+        "type": "delay",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "pauseType": "delay",
+        "timeout": "24",
+        "timeoutUnits": "hours",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 380,
+        "y": 860,
+        "wires": [
+            [
+                "cddb57a3633b49b2"
+            ]
+        ]
+    },
+    {
+        "id": "29dddb995306c5fa",
+        "type": "ui_chart",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "group": "3fa8f2d0f7444e45",
+        "order": 2,
+        "width": 30,
+        "height": 8,
+        "label": "weight change",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "8",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "604800",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1220,
+        "y": 820,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4015c27ce694a13d",
+        "type": "delay",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "pauseType": "rate",
+        "timeout": "1",
+        "timeoutUnits": "hours",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "minute",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": true,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 970,
+        "y": 580,
+        "wires": [
+            [
+                "1cd6287d36673e7c",
+                "518cb048530fedc1"
+            ]
+        ]
+    },
+    {
+        "id": "b6ead3fcfbe7490d",
+        "type": "function",
+        "z": "28ed004ea3c30f44",
+        "name": "subtract",
+        "func": "let lastWeight = flow.get('lastWeight');\nlet weight = flow.get('weight');\n\nmsg.payload = lastWeight - weight;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 800,
+        "y": 820,
+        "wires": [
+            [
+                "8454a4df3723f88a"
+            ]
+        ]
+    },
+    {
+        "id": "21221833c2bdfe11",
+        "type": "function",
+        "z": "28ed004ea3c30f44",
+        "name": "weight",
+        "func": "flow.set(\"weight\", msg.payload);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 800,
+        "wires": [
+            [
+                "b6ead3fcfbe7490d"
+            ]
+        ]
+    },
+    {
+        "id": "cddb57a3633b49b2",
+        "type": "function",
+        "z": "28ed004ea3c30f44",
+        "name": "lastWeight",
+        "func": "flow.set(\"lastWeight\", msg.payload);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 860,
+        "wires": [
+            [
+                "b6ead3fcfbe7490d"
+            ]
+        ]
+    },
+    {
+        "id": "d76b9c2a867a00e0",
+        "type": "ha-sensor",
+        "z": "28ed004ea3c30f44",
+        "name": "temperature",
+        "entityConfig": "1b1edeb98e9cc695",
+        "version": 0,
+        "state": "payload",
+        "stateType": "msg",
+        "attributes": [],
+        "inputOverride": "allow",
+        "outputProperties": [],
+        "x": 1210,
+        "y": 420,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "518cb048530fedc1",
+        "type": "ha-sensor",
+        "z": "28ed004ea3c30f44",
+        "name": "bubbles",
+        "entityConfig": "103cebd332382617",
+        "version": 0,
+        "state": "payload",
+        "stateType": "msg",
+        "attributes": [],
+        "inputOverride": "allow",
+        "outputProperties": [],
+        "x": 1200,
+        "y": 540,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "75a6920b115a951c",
+        "type": "ha-sensor",
+        "z": "28ed004ea3c30f44",
+        "name": "weight",
+        "entityConfig": "2148f5234809fcc8",
+        "version": 0,
+        "state": "payload",
+        "stateType": "msg",
+        "attributes": [],
+        "inputOverride": "allow",
+        "outputProperties": [],
+        "x": 1190,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2b325c7af77b6d41",
+        "type": "delay",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "pauseType": "rate",
+        "timeout": "1",
+        "timeoutUnits": "hours",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "minute",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": true,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 970,
+        "y": 700,
+        "wires": [
+            [
+                "ca3205766332013b",
+                "75a6920b115a951c"
+            ]
+        ]
+    },
+    {
+        "id": "8454a4df3723f88a",
+        "type": "delay",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "pauseType": "rate",
+        "timeout": "1",
+        "timeoutUnits": "hours",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "minute",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": true,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 970,
+        "y": 820,
+        "wires": [
+            [
+                "29dddb995306c5fa",
+                "2866378cf0e8301d"
+            ]
+        ]
+    },
+    {
+        "id": "91a66d9a60cdc7ec",
+        "type": "delay",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "pauseType": "rate",
+        "timeout": "1",
+        "timeoutUnits": "hours",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "minute",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": true,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 970,
+        "y": 460,
+        "wires": [
+            [
+                "d6f9d80b135132e6",
+                "d76b9c2a867a00e0"
+            ]
+        ]
+    },
+    {
+        "id": "2866378cf0e8301d",
+        "type": "ha-sensor",
+        "z": "28ed004ea3c30f44",
+        "name": "weight change",
+        "entityConfig": "61d0451630520ec2",
+        "version": 0,
+        "state": "payload",
+        "stateType": "msg",
+        "attributes": [],
+        "inputOverride": "allow",
+        "outputProperties": [],
+        "x": 1220,
+        "y": 780,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b8163d191bd29f0f",
+        "type": "rbe",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "func": "narrowbandEq",
+        "gap": "1%",
+        "start": "",
+        "inout": "in",
+        "septopics": true,
+        "property": "payload",
+        "topi": "topic",
+        "x": 390,
+        "y": 700,
+        "wires": [
+            [
+                "0b00cfb7231f55e8"
+            ]
+        ]
+    },
+    {
+        "id": "d85d070f33c4afa0",
+        "type": "smooth",
+        "z": "28ed004ea3c30f44",
+        "name": "",
+        "property": "payload",
+        "action": "mean",
+        "count": "60",
+        "round": "0",
+        "mult": "single",
+        "reduce": true,
+        "x": 800,
+        "y": 580,
+        "wires": [
+            [
+                "4015c27ce694a13d"
+            ]
+        ]
+    }
+]

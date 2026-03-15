@@ -1,0 +1,7 @@
+#ifndef WIFI_CREDENTIALS_H
+#define WIFI_CREDENTIALS_H
+
+#define WIFI_SSID "GUSTAVO"
+#define WIFI_PASSWORD "28190406rg"
+
+#endif
